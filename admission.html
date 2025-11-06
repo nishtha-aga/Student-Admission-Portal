@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Admission Portal</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 20px;
+                background-color: #f4f4f4;
+            }
+            h1, h2 {
+                text-align: center;
+            }
+            form {
+                background: #fff;
+                padding: 20px;
+                border-radius: 5px;
+                max-width: 600px;
+                margin: auto;
+            }
+            label {
+                display: block;
+                margin-top: 10px;
+            }
+            input[type="text"], input[type="email"], input[type="number"], select, textarea {
+                width: 100%;
+                padding: 8px;
+                margin-top: 5px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            input[type="submit"] {
+                background-color: #4CAF50;
+                color: white;
+                padding: 10px 15px;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                margin-top: 15px;
+            }
+            input[type="submit"]:hover {
+                background-color: #45a049;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Newton College- Student Admission Portal</h1>
+        <h2>Welcome to the Online Admission Form</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJbHaKmZmSFP82_-3TPIjngtiwnXwvEfN7AQ&s" alt="Newton College Campus" width="600" height="400">
+        <br><br>
+        <p>Please fill in your details accurately to apply for admission to your preferred course.</p>
+        
+        <hr>
+
+       <form method="post">
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="contact">Contact Number:</label>
+    <input type="number" id="contact" name="contact" required>
+
+    <label>Gender:</label>
+    <div class="gender">
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male" style="display:inline;">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female" style="display:inline;">Female</label>
+    </div>
+
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">
+      <option value="bca">B.Tech</option>
+      <option value="bba">MBA</option>
+      <option value="bsc">B.Sc</option>
+    </select>
+
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" rows="4" required></textarea>
+
+    <label for="photo">Upload Photo:</label>
+    <input type="file" id="photo" name="photo">
+    <br>
+
+    <input type="submit" value="Submit Application">
+  </form>
+
+   <footer>
+    © 2025 Newton College. All rights reserved.
+  </footer>
+
+    </body>
+</html>
