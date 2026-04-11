@@ -1,95 +1,192 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Student Admission Portal</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Admission Portal - Newton School Of Technology</title>
         <style>
             body {
                 font-family: Arial, sans-serif;
                 margin: 20px;
                 background-color: #f4f4f4;
+                color: #333;
             }
+
             h1, h2 {
                 text-align: center;
             }
+
+            h1 {
+                color: #2c3e50;
+            }
+
+            h2 {
+                color: #555;
+                font-size: 18px;
+                font-weight: normal;
+            }
+
+            .college-img {
+                display: block;
+                margin: 15px auto;
+                width: 100%;
+                max-width: 600px;
+                height: 250px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+
+            p {
+                text-align: center;
+                color: #666;
+            }
+
             form {
                 background: #fff;
-                padding: 20px;
-                border-radius: 5px;
+                padding: 25px 30px;
+                border-radius: 8px;
                 max-width: 600px;
-                margin: auto;
+                margin: 20px auto;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
             }
+
             label {
                 display: block;
-                margin-top: 10px;
+                margin-top: 15px;
+                font-weight: bold;
+                font-size: 14px;
             }
-            input[type="text"], input[type="email"], input[type="number"], select, textarea {
+
+            input[type="text"],
+            input[type="email"],
+            input[type="tel"],
+            select,
+            textarea {
                 width: 100%;
-                padding: 8px;
+                padding: 9px 10px;
                 margin-top: 5px;
                 border: 1px solid #ccc;
                 border-radius: 4px;
+                font-size: 14px;
+                box-sizing: border-box;
             }
+
+            input[type="text"]:focus,
+            input[type="email"]:focus,
+            input[type="tel"]:focus,
+            select:focus,
+            textarea:focus {
+                border-color: #4CAF50;
+                outline: none;
+            }
+
+            .gender-group {
+                display: flex;
+                gap: 20px;
+                margin-top: 8px;
+            }
+
+            .gender-group label {
+                display: inline;
+                font-weight: normal;
+                margin-top: 0;
+                cursor: pointer;
+            }
+
+            input[type="file"] {
+                margin-top: 8px;
+                font-size: 14px;
+            }
+
             input[type="submit"] {
                 background-color: #4CAF50;
                 color: white;
-                padding: 10px 15px;
+                padding: 11px 20px;
                 border: none;
                 border-radius: 4px;
                 cursor: pointer;
-                margin-top: 15px;
+                margin-top: 20px;
+                font-size: 15px;
+                width: 100%;
             }
+
             input[type="submit"]:hover {
                 background-color: #45a049;
+            }
+
+            footer {
+                text-align: center;
+                margin-top: 30px;
+                padding: 15px;
+                color: #777;
+                font-size: 13px;
+                border-top: 1px solid #ddd;
             }
         </style>
     </head>
     <body>
-        <h1>Newton College- Student Admission Portal</h1>
+
+        <h1>Newton School Of Technology — Student Admission Portal</h1>
         <h2>Welcome to the Online Admission Form</h2>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJbHaKmZmSFP82_-3TPIjngtiwnXwvEfN7AQ&s" alt="Newton College Campus" width="600" height="400">
-        <br><br>
+
+        <img
+            src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80"
+            alt="Newton College Campus"
+            class="college-img"
+        >
+
         <p>Please fill in your details accurately to apply for admission to your preferred course.</p>
-        
+
         <hr>
 
-       <form method="post">
-    <label for="fullname">Full Name:</label>
-    <input type="text" id="fullname" name="fullname" required>
+        <form method="post">
 
-    <label for="email">Email:</label>
-    <input type="email" id="email" name="email" required>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. Nishtha Agarwal" required>
 
-    <label for="contact">Contact Number:</label>
-    <input type="number" id="contact" name="contact" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="e.g. name@email.com" required>
 
-    <label>Gender:</label>
-    <div class="gender">
-      <input type="radio" id="male" name="gender" value="Male">
-      <label for="male" style="display:inline;">Male</label>
-      <input type="radio" id="female" name="gender" value="Female">
-      <label for="female" style="display:inline;">Female</label>
-    </div>
+            <label for="contact">Contact Number:</label>
+            <input type="tel" id="contact" name="contact" placeholder="e.g. 9876543210" required>
 
-    <label for="course">Select Course:</label>
-    <select id="course" name="course">
-      <option value="bca">B.Tech</option>
-      <option value="bba">MBA</option>
-      <option value="bsc">B.Sc</option>
-    </select>
+            <label>Gender:</label>
+            <div class="gender-group">
+                <div>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                </div>
+                <div>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </div>
+                <div>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </div>
+            </div>
 
-    <label for="address">Address:</label>
-    <textarea id="address" name="address" rows="4" required></textarea>
+            <label for="course">Select Course:</label>
+            <select id="course" name="course">
+                <option value="">-- Choose a course --</option>
+                <option value="btech">B.Tech</option>
+                <option value="mba">MBA</option>
+                <option value="bsc">B.Sc</option>
+            </select>
 
-    <label for="photo">Upload Photo:</label>
-    <input type="file" id="photo" name="photo">
-    <br>
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="4" placeholder="Enter your full address..." required></textarea>
 
-    <input type="submit" value="Submit Application">
-  </form>
+            <label for="photo">Upload Photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
 
-   <footer>
-    © 2025 Newton College. All rights reserved.
-  </footer>
+            <input type="submit" value="Submit Application">
+
+        </form>
+
+        <footer>
+            &copy; 2025 Newton School Of Technology. All rights reserved.
+        </footer>
 
     </body>
 </html>
